@@ -1,0 +1,10 @@
+{
+  "team": "Sunrise Eagles",
+  "players": [
+    { "name": "Liam Brooks", "position": "Guard", "age": 22, "points_per_game": 18.4 },
+    { "name": "Noah Carter", "position": "Forward", "age": 24, "points_per_game": 15.7 },
+    { "name": "Ethan Hayes", "position": "Center", "age": 25, "points_per_game": 12.3 },
+    { "name": "Aiden Ross", "position": "Guard", "age": 21, "points_per_game": 14.9 },
+    { "name": "Mason Green", "position": "Forward", "age": 23, "points_per_game": 11.5 }
+  ]
+}
